@@ -1,0 +1,17 @@
+from product import Product
+from product_manager import ProductManager
+
+manager = ProductManager()
+
+product1 = Product("Laptop", 80000, 5)
+product2 = Product("Mis", 2000, 10)
+product3 = Product("Tastatura", 5000, 7)
+
+manager.add_product(product1)
+manager.add_product(product2)
+manager.add_product(product3)
+
+print("Dostupni proizvodi:")
+manager.display_products()
+
+print(f"\nUkupna vrednost inventara: {manager.total_inventory_value()} RSD")
