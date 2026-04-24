@@ -15,3 +15,9 @@ print("Dostupni proizvodi:")
 manager.display_products()
 
 print(f"\nUkupna vrednost inventara: {manager.total_inventory_value()} RSD")
+
+print("\nUklanjanje proizvoda 'Mis':")
+manager.remove_product("Mis")
+
+print("\nProizvodi nakon uklanjanja:")
+manager.display_products()
